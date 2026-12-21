@@ -1,1 +1,0 @@
-# manataubisa.github.io
